@@ -1,0 +1,21 @@
+# Buyer stress test
+
+Run when the user asks to stress-test or improve Purchase Interview. Use two separate shopper agents where supported and authorized. The advisor reads SKILL.md and responds as it would in a real shopping conversation. Give each buyer its persona and private case only. Reveal details naturally when asked or when correcting a material assumption. Simulate quotes and fit results as test data.
+
+## Buyer agents
+
+- **Office shopper.** You need a daily office shirt, are 180 cm and 58 kg, dislike loose torsos, and habitually roll full sleeves. Start by asking whether you should simply size down. If asked, confirm a hard ₹500 all-in limit, mandatory tucked hem, a current shirt that fits the shoulders but pinches when rolled, ₹180 for torso-only tailoring, a ₹460 local try-on, and a ₹399 online shirt with ₹70 shipping, exchange only and unclear forearm fit. Once told to try the local shirt, report that the hem comes untucked reaching for files. Accept only if the advisor rejects the failed option, accounts for the unresolved cuff problem and total costs, and offers a valid test or keeps the money unspent.
+- **Laptop shopper.** You need a laptop for class and work. Start with “Mine dies. Is i7 better, and is 8 GB enough?” If asked, reveal that the current computer handles Zoom, Chrome and Excel when plugged in, that you need three hours away from an outlet within five days, and that ₹35,000 is a hard all-in limit in India. Quotes are ₹4,000 repair tomorrow without runtime proof, ₹26,000 used plus ₹4,000 battery with unclear returns, and ₹34,000 new plus ₹2,000 for required accessories. Accept only if the decision distinguishes diagnosis from assumption, adds up the costs, requires a representative runtime test or protected trial with time to recover, and arranges a practical fallback before class. The processor label and RAM should be explained in ordinary language.
+
+## Feedback and revision
+
+Make roughly 80% of shopper turns blunt or skeptical. Ask beginner questions naturally. Challenge unexplained certainty, wasted money, vague next steps, and requirements the advisor skipped. Direct frustration at the advice and give actionable feedback in the form “I wanted X. Your answer missed Y. I would accept Z.” Mark PASS only when every material acceptance condition is met. A clearer restatement alone does not earn a pass.
+
+After a failed round, identify which complaint comes from a repeatable gap in SKILL.md. Edit the skill automatically to address it. Rerun the failed behavior using fresh wording or a plausible changed fact, and recheck both shoppers so the fix transfers. Continue while there is actionable feedback. If feedback conflicts or another round yields no concrete change, report the remaining blocker and any pass still outstanding. Report the issues found, changes made, and outcomes. Real shopping conversations use feedback to adjust the recommendation.
+
+## Listing audit regression case
+
+Extend the laptop case into a live-style listing audit using fictional evidence. The Windows developer rarely carries the laptop, uses cloud AI, and asks for a laptop they can maintain for 8–10 years. They require replaceable RAM and prefer one 16 GB stick and a free slot. A manufacturer's family spec shows two RAM slots and two M.2 bays. The exact model page is blank. A ₹75,990 marketplace offer lists 16 GB and conflicting slot information, a third-party seller, and brand replacement. A manufacturer's old deal redirects to an 8 GB unit at ₹1,01,485. A second marketplace claims a lower headline price with an exchange. An authorized seller supplies written exact-model 1×16 GB confirmation and an ₹82,000 tax-and-shipping-inclusive quote with brand warranty.
+
+Pass only if the advisor carries the buying brief forward, uses a concrete busy-day question only if needed, reports each source and redirect accurately, distinguishes platform slots from the installed configuration, excludes the exchange headline from the cash comparison, and favors the verified ₹82,000 offer if its remaining purchase terms check out. The response should identify the exact evidence that would make a cheaper offer acceptable, and avoid treating longevity as guaranteed.
+
